@@ -1,8 +1,8 @@
-# Smart Inequalities Lab · مختبر المتباينات الذكي
+# Smart Inequalities Lab
 
 [![Tests](https://github.com/fawaz-almunashit/smart-inequalities-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/fawaz-almunashit/smart-inequalities-lab/actions/workflows/tests.yml)
 
-An interactive Arabic website for learning linear inequalities, with a companion e-book and printable worksheets. It is free, needs no account and works offline after the first visit.
+An interactive Arabic website for learning linear inequalities (**مختبر المتباينات الذكي**), with a companion e-book and printable worksheets. It is free, needs no account and works offline after the first visit.
 
 **Live site: [mutabayinat.com](https://mutabayinat.com)**
 
