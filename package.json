@@ -1,0 +1,13 @@
+{
+  "name": "smart-inequalities-lab",
+  "version": "1.0.0",
+  "description": "Problem generator and interactive tools behind mutabayinat.com",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node test/gen.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
